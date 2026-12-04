@@ -1,0 +1,43 @@
+"""Public interface, re-exported from the implementation module."""
+
+from .nlri import (
+    VERSION,
+    MAX_SEQ,
+    PROTO_MAX,
+    PORT_MAX,
+    MAX_RATE,
+    COMPONENTS,
+    TYPE_ORDER,
+    AFIS,
+    STATES,
+    EVENTS,
+    parse_component,
+    parse_nlri,
+    parse_rule,
+    rule_mac,
+    verify_mac,
+    match_packet,
+    admit_step,
+    evaluate,
+)
+
+__all__ = [
+    "VERSION",
+    "MAX_SEQ",
+    "PROTO_MAX",
+    "PORT_MAX",
+    "MAX_RATE",
+    "COMPONENTS",
+    "TYPE_ORDER",
+    "AFIS",
+    "STATES",
+    "EVENTS",
+    "parse_component",
+    "parse_nlri",
+    "parse_rule",
+    "rule_mac",
+    "verify_mac",
+    "match_packet",
+    "admit_step",
+    "evaluate",
+]
