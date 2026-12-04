@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/flowspec/__init__.py
+src/flowspec/nlri.py
+src/sec10_bgp_flowspec.egg-info/PKG-INFO
+src/sec10_bgp_flowspec.egg-info/SOURCES.txt
+src/sec10_bgp_flowspec.egg-info/dependency_links.txt
+src/sec10_bgp_flowspec.egg-info/top_level.txt
+tests/test_public.py

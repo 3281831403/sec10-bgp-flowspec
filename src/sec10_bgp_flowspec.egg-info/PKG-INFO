@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: sec10-bgp-flowspec
+Version: 0.1.0
+Summary: BGP FlowSpec: NLRI components, action, rule MAC and admission state
+Requires-Python: >=3.9
